@@ -24,7 +24,7 @@ NOTE:
 persistent pins have their current states pushed to the WebIOPi before their attributes are updated so that they may not be overwritten by external sources.
 
 * updatePi(int index)
-Update the GPIO state of the pi at index.
+Update the GPIO state of the pi at index. Only call this method after setupPi has been called for the same index.
 
 NOTE: the following are REST API methods for WebIOPI. All these methods have a boolean field 'update'. if update = true, then the method will update the Pi's state right after making the call. However, doing this can cause race conditions to occur with persistent pins where they may be updated to their old value and should be used carefully. It is better to make update calls separately on timed intervals making sure no REST calls might interfere with them. Hence you should probably always set this to false.
 
