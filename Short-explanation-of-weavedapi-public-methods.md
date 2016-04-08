@@ -45,6 +45,8 @@ Set the function of the the specific pin (pinNumber) from the Pi at index piInde
 * SetPiGPIOPinValue(int piIndex, int pinNumber, boolean val, boolean update)
 Set the value of the the specific pin (pinNumber) from the Pi at index piIndex.
 
+The following methods provide a way to easily get all relevant information about a Pi or its GPIO without having to make multiple get calls.
+
 * exportPiPinJSON(int index, int pin)
 Exports the state of a specific pin from a specific Pi into a JSON string
 
