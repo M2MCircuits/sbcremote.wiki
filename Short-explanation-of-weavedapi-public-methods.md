@@ -54,6 +54,6 @@ Exports the state of the specified Pi into a JSON string (not identical to the f
 * getPiPinInfoArray(int piIndex)
 Returns an ArrayList containing PinInfoObj objects. These objects contain information about the pins from the Pi at index piIndex and have methods for extracting that information (see class source code).
 
-* getPiInfoArray(int piIndex)
+* getPiInfoArray()
 Returns an ArrayList containing PiInfoObj objects. These objects contain information about the Pi at index piIndex and have methods for extracting that information (see class source code). This can be used to determine a specific Pi's index in the weavedapi object.
 
