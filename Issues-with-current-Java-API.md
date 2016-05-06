@@ -3,4 +3,4 @@
 * Methods meant to initialize objects from saved data are unimplemented.
 * Methods meant to set up from saved attributes are unimplemented.  
 * No log out function.
-* Not known if API will distinguish Pi from other services listed on Weaved (device type may not be unique for Pi). 
+* API cannot tell which devices are WebIOPi-enabled Raspberry Pis
