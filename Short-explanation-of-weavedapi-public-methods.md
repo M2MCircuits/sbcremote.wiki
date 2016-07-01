@@ -57,3 +57,5 @@ Returns an ArrayList containing PinInfoObj objects. These objects contain inform
 * getPiInfoArray()
 Returns an ArrayList containing PiInfoObj objects. These objects contain information about the Pi at index piIndex and have methods for extracting that information (see class source code). This can be used to determine a specific Pi's index in the weavedapi object.
 
+for full documentation:
+https://github.com/M2MCircuits/sbcremote/blob/master/JavaAPI/Method%20Summary%20for%20JavaAPIv2.docx
